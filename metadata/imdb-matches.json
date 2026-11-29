@@ -2664,6 +2664,52 @@
     "status": "confident",
     "verified_at": "2026-11-05T14:32:44.757055+00:00"
   },
+  "eetha": {
+    "authoritative_titles": [
+      "Eetha",
+      "Eetha",
+      "ईथा"
+    ],
+    "imdb_id": "tt38840418",
+    "key": "eetha",
+    "matched_by": [
+      "German localized title",
+      "exact year",
+      "runtime within fifteen",
+      "original language"
+    ],
+    "matched_title": "Eetha",
+    "matched_year": 2026,
+    "query_title": "Eetha",
+    "reason": null,
+    "resolved_via": "eetha|2026",
+    "score": 86,
+    "status": "confident",
+    "verified_at": "2026-11-29T15:28:07.871456+00:00"
+  },
+  "eetha|2026": {
+    "authoritative_titles": [
+      "Eetha",
+      "Eetha",
+      "ईथा"
+    ],
+    "imdb_id": "tt38840418",
+    "key": "eetha|2026",
+    "matched_by": [
+      "German localized title",
+      "exact year",
+      "runtime within fifteen",
+      "original language"
+    ],
+    "matched_title": "Eetha",
+    "matched_year": 2026,
+    "query_title": "Eetha",
+    "reason": null,
+    "resolved_via": null,
+    "score": 86,
+    "status": "confident",
+    "verified_at": "2026-11-29T15:28:07.871456+00:00"
+  },
   "ein nobody gegen putin": {
     "authoritative_titles": [],
     "imdb_id": null,
@@ -5776,6 +5822,20 @@
     "status": "confident",
     "verified_at": "2026-08-06T08:51:49.658218+00:00"
   },
+  "przepis na swieta the perfect holiday recipe|2026": {
+    "authoritative_titles": [],
+    "imdb_id": null,
+    "key": "przepis na swieta the perfect holiday recipe|2026",
+    "matched_by": [],
+    "matched_title": null,
+    "matched_year": null,
+    "query_title": "Przepis na swieta - The Perfect Holiday Recipe",
+    "reason": "no_imdb_id",
+    "resolved_via": null,
+    "score": 75,
+    "status": "search_fallback",
+    "verified_at": "2026-11-29T15:28:07.180193+00:00"
+  },
   "puella magi madoka magica der film walpurgisnacht rising jap mit deutschen ut": {
     "authoritative_titles": [
       "Puella Magi Madoka Magica the Movie -Walpurgisnacht: Rising-",
@@ -6926,6 +6986,41 @@
     "score": 50,
     "status": "search_fallback",
     "verified_at": "2026-08-04T07:26:34.588557+00:00"
+  },
+  "star trek the motion picture": {
+    "authoritative_titles": [
+      "Star Trek - Der Film",
+      "Star Trek: The Motion Picture",
+      "Star Trek: The Motion Picture",
+      "スタートレック",
+      "スター・トレック",
+      "Звездный путь: Фильм",
+      "Űrszekerek: Csillagösvény",
+      "Star Trek: Csillagösvény",
+      "Стар Трек 1",
+      "Zvjezdane staze: The Motion Picture",
+      "星际旅行1：无限太空",
+      "Star Trek: The Motion Picture - The Director's Edition",
+      "La Patrouille du Cosmos",
+      "星际迷航1：无限太空",
+      "Star Trek 01 - Der Film",
+      "Star Trek - 01 - Der Film"
+    ],
+    "imdb_id": "tt0079945",
+    "key": "star trek the motion picture",
+    "matched_by": [
+      "English title",
+      "director match",
+      "runtime within five"
+    ],
+    "matched_title": "Star Trek: The Motion Picture",
+    "matched_year": 1979,
+    "query_title": "Star Trek: The Motion Picture",
+    "reason": null,
+    "resolved_via": null,
+    "score": 93,
+    "status": "confident",
+    "verified_at": "2026-11-29T15:28:08.357432+00:00"
   },
   "strange river": {
     "authoritative_titles": [

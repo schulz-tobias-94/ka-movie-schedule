@@ -7,62 +7,12 @@
   "error": null,
   "fresh": true,
   "requested_date_range": {
-    "end": "2026-12-05",
-    "start": "2026-11-28"
+    "end": "2026-12-06",
+    "start": "2026-11-29"
   },
-  "retrieved_at": "2026-11-28T16:25:39.554261+01:00",
+  "retrieved_at": "2026-11-29T16:27:27.207919+01:00",
   "schema_version": 4,
   "screenings": [
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-11-28",
-      "dimension": null,
-      "director_names": [
-        "Yuval Abraham",
-        "Rachel Szor"
-      ],
-      "format_label": "OmU",
-      "movie_title": "NAZA",
-      "movie_url": "https://www.schauburg.de/film/naza",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 80,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "17:00:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-11-28",
-      "dimension": null,
-      "director_names": [
-        "Javier Calvo",
-        "Javier Ambrossi"
-      ],
-      "format_label": "OmU",
-      "movie_title": "La Bola negra",
-      "movie_url": "https://www.schauburg.de/film/la-bola-negra",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 155,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "20:45:00"
-    },
     {
       "alternate_titles": [],
       "auditorium": null,
