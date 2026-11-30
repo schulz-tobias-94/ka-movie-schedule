@@ -526,6 +526,29 @@
     "status": "search_fallback",
     "verified_at": "2026-11-18T15:33:45.302999+00:00"
   },
+  "behemoth stücke eines lebens": {
+    "authoritative_titles": [
+      "Behemoth! Stücke eines Lebens",
+      "Behemoth!",
+      "Behemoth!",
+      "Behemotas!"
+    ],
+    "imdb_id": "tt36415529",
+    "key": "behemoth stücke eines lebens",
+    "matched_by": [
+      "German localized title",
+      "director match",
+      "runtime within five"
+    ],
+    "matched_title": "Behemoth!",
+    "matched_year": 2026,
+    "query_title": "Behemoth! Stücke eines Lebens",
+    "reason": null,
+    "resolved_via": null,
+    "score": 93,
+    "status": "confident",
+    "verified_at": "2026-11-30T19:00:35.374393+00:00"
+  },
   "bethlehem kudumba unit": {
     "authoritative_titles": [
       "Bethlehem Kudumba Unit",
