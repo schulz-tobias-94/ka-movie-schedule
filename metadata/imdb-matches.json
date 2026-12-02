@@ -526,6 +526,29 @@
     "status": "search_fallback",
     "verified_at": "2026-11-18T15:33:45.302999+00:00"
   },
+  "behemoth": {
+    "authoritative_titles": [
+      "Behemoth! Stücke eines Lebens",
+      "Behemoth!",
+      "Behemoth!",
+      "Behemotas!"
+    ],
+    "imdb_id": "tt36415529",
+    "key": "behemoth",
+    "matched_by": [
+      "English title",
+      "director match",
+      "runtime within five"
+    ],
+    "matched_title": "Behemoth!",
+    "matched_year": 2026,
+    "query_title": "Behemoth!",
+    "reason": null,
+    "resolved_via": null,
+    "score": 93,
+    "status": "confident",
+    "verified_at": "2026-12-02T02:08:32.627014+00:00"
+  },
   "behemoth stücke eines lebens": {
     "authoritative_titles": [
       "Behemoth! Stücke eines Lebens",
@@ -8662,6 +8685,20 @@
     "score": 94,
     "status": "confident",
     "verified_at": "2026-09-24T11:39:53.066057+00:00"
+  },
+  "violent night eine tödliche bescherung": {
+    "authoritative_titles": [],
+    "imdb_id": null,
+    "key": "violent night eine tödliche bescherung",
+    "matched_by": [],
+    "matched_title": null,
+    "matched_year": null,
+    "query_title": "Violent Night - Eine Tödliche Bescherung",
+    "reason": "ambiguous",
+    "resolved_via": null,
+    "score": 56,
+    "status": "search_fallback",
+    "verified_at": "2026-12-02T02:08:31.427593+00:00"
   },
   "vishwanath sons": {
     "authoritative_titles": [
