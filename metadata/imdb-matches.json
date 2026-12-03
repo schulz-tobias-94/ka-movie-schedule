@@ -3548,6 +3548,20 @@
     "status": "search_fallback",
     "verified_at": "2026-11-24T17:35:06.059849+00:00"
   },
+  "high school musical sing along": {
+    "authoritative_titles": [],
+    "imdb_id": null,
+    "key": "high school musical sing along",
+    "matched_by": [],
+    "matched_title": null,
+    "matched_year": null,
+    "query_title": "High School Musical (Sing-along",
+    "reason": "no_match",
+    "resolved_via": null,
+    "score": null,
+    "status": "search_fallback",
+    "verified_at": "2026-12-03T07:01:45.287761+00:00"
+  },
   "hindi engl omu awarapan 2": {
     "authoritative_titles": [
       "Awarapan 2",
@@ -4583,6 +4597,50 @@
     "score": 33,
     "status": "search_fallback",
     "verified_at": "2026-09-23T11:29:00.869239+00:00"
+  },
+  "mayan": {
+    "authoritative_titles": [
+      "Mayan: Chapter 1",
+      "Mayan - Chapter 1",
+      "മായൻ  - Chapter 1"
+    ],
+    "imdb_id": "tt40919730",
+    "key": "mayan",
+    "matched_by": [
+      "original title",
+      "exact year",
+      "runtime within fifteen"
+    ],
+    "matched_title": "Mayan - Chapter 1",
+    "matched_year": 2026,
+    "query_title": "MAYAN",
+    "reason": null,
+    "resolved_via": "mayan|2026",
+    "score": 80,
+    "status": "confident",
+    "verified_at": "2026-12-03T07:01:45.221861+00:00"
+  },
+  "mayan|2026": {
+    "authoritative_titles": [
+      "Mayan: Chapter 1",
+      "Mayan - Chapter 1",
+      "മായൻ  - Chapter 1"
+    ],
+    "imdb_id": "tt40919730",
+    "key": "mayan|2026",
+    "matched_by": [
+      "original title",
+      "exact year",
+      "runtime within fifteen"
+    ],
+    "matched_title": "Mayan - Chapter 1",
+    "matched_year": 2026,
+    "query_title": "MAYAN",
+    "reason": null,
+    "resolved_via": null,
+    "score": 80,
+    "status": "confident",
+    "verified_at": "2026-12-03T07:01:45.221861+00:00"
   },
   "meine frau unsere schwiegertochter und ich engl omu": {
     "authoritative_titles": [

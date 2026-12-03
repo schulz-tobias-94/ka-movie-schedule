@@ -7,109 +7,12 @@
   "error": null,
   "fresh": true,
   "requested_date_range": {
-    "end": "2026-12-09",
-    "start": "2026-12-02"
+    "end": "2026-12-10",
+    "start": "2026-12-03"
   },
-  "retrieved_at": "2026-12-02T03:08:24.710075+01:00",
+  "retrieved_at": "2026-12-03T08:01:41.780075+01:00",
   "schema_version": 4,
   "screenings": [
-    {
-      "alternate_titles": [],
-      "auditorium": "Universum 5",
-      "booking_url": "https://kinotickets.express/universum-city-karlsruhe/booking/15436",
-      "cinema_id": "universum",
-      "cinema_name": "Universum City Kinos Karlsruhe",
-      "date": "2026-12-02",
-      "dimension": "2D",
-      "director_names": [
-        "Jason Hand",
-        "Fawn Veerasunthorn"
-      ],
-      "format_label": "OmU",
-      "movie_title": "Wie verhext (engl.OmU)",
-      "movie_url": null,
-      "original_language": "English",
-      "original_title": "Hexed",
-      "production_countries": [],
-      "release_year": 2026,
-      "runtime_minutes": 103,
-      "screening_url": "https://www.universum-city.de/de/programm/1698992/46760518",
-      "subtitle_language": "German",
-      "technology": "D-BOX",
-      "time": "14:00:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": "Universum 3",
-      "booking_url": "https://kinotickets.express/universum-city-karlsruhe/booking/14753",
-      "cinema_id": "universum",
-      "cinema_name": "Universum City Kinos Karlsruhe",
-      "date": "2026-12-02",
-      "dimension": "2D",
-      "director_names": [
-        "Martin McDonagh"
-      ],
-      "format_label": "OmU",
-      "movie_title": "Wild Horse Nine",
-      "movie_url": "https://www.universum-city.de/de/programm/1598110",
-      "original_language": "English",
-      "original_title": "Wild Horse Nine",
-      "production_countries": [],
-      "release_year": 2026,
-      "runtime_minutes": 117,
-      "screening_url": "https://www.universum-city.de/de/programm/1598110/46778850",
-      "subtitle_language": "German",
-      "technology": null,
-      "time": "15:15:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": "Universum 2",
-      "booking_url": "https://kinotickets.express/universum-city-karlsruhe/booking/14731",
-      "cinema_id": "universum",
-      "cinema_name": "Universum City Kinos Karlsruhe",
-      "date": "2026-12-02",
-      "dimension": "2D",
-      "director_names": [
-        "John Hamburg"
-      ],
-      "format_label": "OmU",
-      "movie_title": "Meine Frau, unsere Schwiegertochter und ich (engl.OmU))",
-      "movie_url": null,
-      "original_language": "English",
-      "original_title": "Focker In-Law",
-      "production_countries": [],
-      "release_year": 2026,
-      "runtime_minutes": 105,
-      "screening_url": "https://www.universum-city.de/de/programm/1767084/46638612",
-      "subtitle_language": "German",
-      "technology": null,
-      "time": "17:45:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": "Universum 4",
-      "booking_url": "https://kinotickets.express/universum-city-karlsruhe/booking/15535",
-      "cinema_id": "universum",
-      "cinema_name": "Universum City Kinos Karlsruhe",
-      "date": "2026-12-02",
-      "dimension": "2D",
-      "director_names": [
-        "Noah Segan"
-      ],
-      "format_label": "OmU",
-      "movie_title": "The Only Living Pickpocket In New York",
-      "movie_url": null,
-      "original_language": "English",
-      "original_title": "The Only Living Pickpocket in New York",
-      "production_countries": [],
-      "release_year": 2026,
-      "runtime_minutes": 88,
-      "screening_url": "https://www.universum-city.de/de/programm/1650974/46779090",
-      "subtitle_language": "German",
-      "technology": null,
-      "time": "18:00:00"
-    },
     {
       "alternate_titles": [],
       "auditorium": "Universum 4",
@@ -118,7 +21,9 @@
       "cinema_name": "Universum City Kinos Karlsruhe",
       "date": "2026-12-03",
       "dimension": "2D",
-      "director_names": [],
+      "director_names": [
+        "Ozan Açıktan"
+      ],
       "format_label": "OmU",
       "movie_title": "2 Aile Arasinda",
       "movie_url": null,
@@ -127,7 +32,7 @@
       "production_countries": [],
       "release_year": 2026,
       "runtime_minutes": 143,
-      "screening_url": null,
+      "screening_url": "https://www.universum-city.de/de/programm/1897845/46895722",
       "subtitle_language": "German",
       "technology": null,
       "time": "17:45:00"
@@ -152,7 +57,7 @@
       "production_countries": [],
       "release_year": 2026,
       "runtime_minutes": 103,
-      "screening_url": null,
+      "screening_url": "https://www.universum-city.de/de/programm/1698992/46895753",
       "subtitle_language": "German",
       "technology": "D-BOX",
       "time": "19:45:00"
@@ -165,7 +70,9 @@
       "cinema_name": "Universum City Kinos Karlsruhe",
       "date": "2026-12-03",
       "dimension": "2D",
-      "director_names": [],
+      "director_names": [
+        "Francis Lawrence"
+      ],
       "format_label": "OmU",
       "movie_title": "Die Tribute von Panem - Sunrise on the Reaping (engl.OmU)",
       "movie_url": null,
@@ -174,7 +81,7 @@
       "production_countries": [],
       "release_year": 2026,
       "runtime_minutes": 159,
-      "screening_url": null,
+      "screening_url": "https://www.universum-city.de/de/programm/1687411/46895746",
       "subtitle_language": "German",
       "technology": "D-BOX",
       "time": "20:15:00"
@@ -231,7 +138,9 @@
       "cinema_name": "Universum City Kinos Karlsruhe",
       "date": "2026-12-04",
       "dimension": "2D",
-      "director_names": [],
+      "director_names": [
+        "Ozan Açıktan"
+      ],
       "format_label": "OmU",
       "movie_title": "2 Aile Arasinda",
       "movie_url": null,
@@ -253,9 +162,7 @@
       "cinema_name": "Universum City Kinos Karlsruhe",
       "date": "2026-12-04",
       "dimension": "2D",
-      "director_names": [
-        "John Hamburg"
-      ],
+      "director_names": [],
       "format_label": "OmU",
       "movie_title": "Meine Frau, unsere Schwiegertochter und ich (engl.OmU))",
       "movie_url": null,
@@ -299,7 +206,9 @@
       "cinema_name": "Universum City Kinos Karlsruhe",
       "date": "2026-12-05",
       "dimension": "2D",
-      "director_names": [],
+      "director_names": [
+        "Ozan Açıktan"
+      ],
       "format_label": "OmU",
       "movie_title": "2 Aile Arasinda",
       "movie_url": null,
@@ -321,7 +230,9 @@
       "cinema_name": "Universum City Kinos Karlsruhe",
       "date": "2026-12-05",
       "dimension": "2D",
-      "director_names": [],
+      "director_names": [
+        "Francis Lawrence"
+      ],
       "format_label": "OmU",
       "movie_title": "Die Tribute von Panem - Sunrise on the Reaping (engl.OmU)",
       "movie_url": null,
@@ -343,9 +254,7 @@
       "cinema_name": "Universum City Kinos Karlsruhe",
       "date": "2026-12-05",
       "dimension": "2D",
-      "director_names": [
-        "Martin McDonagh"
-      ],
+      "director_names": [],
       "format_label": "OmU",
       "movie_title": "Wild Horse Nine",
       "movie_url": "https://www.universum-city.de/de/programm/1598110",
@@ -358,6 +267,28 @@
       "subtitle_language": "German",
       "technology": null,
       "time": "21:00:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": "Universum 4",
+      "booking_url": "https://kinotickets.express/universum-city-karlsruhe/booking/15379",
+      "cinema_id": "universum",
+      "cinema_name": "Universum City Kinos Karlsruhe",
+      "date": "2026-12-06",
+      "dimension": "2D",
+      "director_names": [],
+      "format_label": "OmU",
+      "movie_title": "MAYAN",
+      "movie_url": null,
+      "original_language": null,
+      "original_title": "മായൻ  - Chapter 1",
+      "production_countries": [],
+      "release_year": 2026,
+      "runtime_minutes": 145,
+      "screening_url": null,
+      "subtitle_language": "English",
+      "technology": null,
+      "time": "11:15:00"
     },
     {
       "alternate_titles": [],
@@ -377,7 +308,7 @@
       "release_year": 2026,
       "runtime_minutes": 110,
       "screening_url": null,
-      "subtitle_language": "German",
+      "subtitle_language": "English",
       "technology": null,
       "time": "11:30:00"
     },
@@ -455,9 +386,7 @@
       "cinema_name": "Universum City Kinos Karlsruhe",
       "date": "2026-12-06",
       "dimension": "2D",
-      "director_names": [
-        "John Hamburg"
-      ],
+      "director_names": [],
       "format_label": "OmU",
       "movie_title": "Meine Frau, unsere Schwiegertochter und ich (engl.OmU))",
       "movie_url": null,
@@ -479,7 +408,9 @@
       "cinema_name": "Universum City Kinos Karlsruhe",
       "date": "2026-12-06",
       "dimension": "2D",
-      "director_names": [],
+      "director_names": [
+        "Ozan Açıktan"
+      ],
       "format_label": "OmU",
       "movie_title": "2 Aile Arasinda",
       "movie_url": null,
@@ -501,7 +432,9 @@
       "cinema_name": "Universum City Kinos Karlsruhe",
       "date": "2026-12-07",
       "dimension": "2D",
-      "director_names": [],
+      "director_names": [
+        "Ozan Açıktan"
+      ],
       "format_label": "OmU",
       "movie_title": "2 Aile Arasinda",
       "movie_url": null,
@@ -533,7 +466,7 @@
       "release_year": 2026,
       "runtime_minutes": 110,
       "screening_url": null,
-      "subtitle_language": "German",
+      "subtitle_language": "English",
       "technology": null,
       "time": "18:30:00"
     },
@@ -567,9 +500,7 @@
       "cinema_name": "Universum City Kinos Karlsruhe",
       "date": "2026-12-08",
       "dimension": "2D",
-      "director_names": [
-        "Noah Segan"
-      ],
+      "director_names": [],
       "format_label": "OmU",
       "movie_title": "The Only Living Pickpocket In New York",
       "movie_url": null,
@@ -591,7 +522,9 @@
       "cinema_name": "Universum City Kinos Karlsruhe",
       "date": "2026-12-08",
       "dimension": "2D",
-      "director_names": [],
+      "director_names": [
+        "Ozan Açıktan"
+      ],
       "format_label": "OmU",
       "movie_title": "2 Aile Arasinda",
       "movie_url": null,
@@ -638,9 +571,7 @@
       "cinema_name": "Universum City Kinos Karlsruhe",
       "date": "2026-12-08",
       "dimension": "2D",
-      "director_names": [
-        "John Hamburg"
-      ],
+      "director_names": [],
       "format_label": "OmU",
       "movie_title": "Meine Frau, unsere Schwiegertochter und ich (engl.OmU))",
       "movie_url": null,
@@ -662,7 +593,9 @@
       "cinema_name": "Universum City Kinos Karlsruhe",
       "date": "2026-12-09",
       "dimension": "2D",
-      "director_names": [],
+      "director_names": [
+        "Ozan Açıktan"
+      ],
       "format_label": "OmU",
       "movie_title": "2 Aile Arasinda",
       "movie_url": null,
@@ -684,9 +617,7 @@
       "cinema_name": "Universum City Kinos Karlsruhe",
       "date": "2026-12-09",
       "dimension": "2D",
-      "director_names": [
-        "Martin McDonagh"
-      ],
+      "director_names": [],
       "format_label": "OmU",
       "movie_title": "Wild Horse Nine",
       "movie_url": "https://www.universum-city.de/de/programm/1598110",
@@ -708,7 +639,77 @@
       "cinema_name": "Universum City Kinos Karlsruhe",
       "date": "2026-12-09",
       "dimension": "2D",
+      "director_names": [
+        "Francis Lawrence"
+      ],
+      "format_label": "OmU",
+      "movie_title": "Die Tribute von Panem - Sunrise on the Reaping (engl.OmU)",
+      "movie_url": null,
+      "original_language": "English",
+      "original_title": "The Hunger Games: Sunrise on the Reaping",
+      "production_countries": [],
+      "release_year": 2026,
+      "runtime_minutes": 159,
+      "screening_url": null,
+      "subtitle_language": "German",
+      "technology": "D-BOX",
+      "time": "20:15:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": "Universum 2",
+      "booking_url": "https://kinotickets.express/universum-city-karlsruhe/booking/14882",
+      "cinema_id": "universum",
+      "cinema_name": "Universum City Kinos Karlsruhe",
+      "date": "2026-12-10",
+      "dimension": "2D",
       "director_names": [],
+      "format_label": "OmU",
+      "movie_title": "Meine Frau, unsere Schwiegertochter und ich (engl.OmU))",
+      "movie_url": null,
+      "original_language": "English",
+      "original_title": "Focker In-Law",
+      "production_countries": [],
+      "release_year": 2026,
+      "runtime_minutes": 105,
+      "screening_url": null,
+      "subtitle_language": "German",
+      "technology": null,
+      "time": "19:30:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": "Universum 4",
+      "booking_url": "https://kinotickets.express/universum-city-karlsruhe/booking/15654",
+      "cinema_id": "universum",
+      "cinema_name": "Universum City Kinos Karlsruhe",
+      "date": "2026-12-10",
+      "dimension": "2D",
+      "director_names": [],
+      "format_label": "OmU",
+      "movie_title": "Wildwood",
+      "movie_url": null,
+      "original_language": "English",
+      "original_title": "Wildwood",
+      "production_countries": [],
+      "release_year": 2026,
+      "runtime_minutes": 131,
+      "screening_url": null,
+      "subtitle_language": "German",
+      "technology": null,
+      "time": "19:45:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": "Universum 5",
+      "booking_url": "https://kinotickets.express/universum-city-karlsruhe/booking/15636",
+      "cinema_id": "universum",
+      "cinema_name": "Universum City Kinos Karlsruhe",
+      "date": "2026-12-10",
+      "dimension": "2D",
+      "director_names": [
+        "Francis Lawrence"
+      ],
       "format_label": "OmU",
       "movie_title": "Die Tribute von Panem - Sunrise on the Reaping (engl.OmU)",
       "movie_url": null,
