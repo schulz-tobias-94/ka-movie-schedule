@@ -7,108 +7,12 @@
   "error": null,
   "fresh": true,
   "requested_date_range": {
-    "end": "2026-12-10",
-    "start": "2026-12-03"
+    "end": "2026-12-11",
+    "start": "2026-12-04"
   },
-  "retrieved_at": "2026-12-03T08:01:06.508181+01:00",
+  "retrieved_at": "2026-12-04T15:42:06.984161+01:00",
   "schema_version": 4,
   "screenings": [
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-03",
-      "dimension": null,
-      "director_names": [
-        "Peter Farrelly"
-      ],
-      "format_label": "OmU",
-      "movie_title": "I Play Rocky",
-      "movie_url": "https://www.schauburg.de/film/i-play-rocky",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 128,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "16:00:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-03",
-      "dimension": null,
-      "director_names": [
-        "Bob Fosse"
-      ],
-      "format_label": "OV",
-      "movie_title": "All that Jazz",
-      "movie_url": "https://www.schauburg.de/film/al-that-jazz-ov",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 96,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "18:45:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-03",
-      "dimension": null,
-      "director_names": [
-        "Nathan Fielder & Lance Oppenheim"
-      ],
-      "format_label": "OV",
-      "movie_title": "You Can See Everything",
-      "movie_url": "https://www.schauburg.de/film/you-can-see-everything-ov",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 174,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "20:30:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-03",
-      "dimension": null,
-      "director_names": [
-        "Tony Gilroy"
-      ],
-      "format_label": "OV",
-      "movie_title": "Behemoth!",
-      "movie_url": "https://www.schauburg.de/film/behemoth-stuecke-eines-lebens",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 124,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "20:55:00"
-    },
     {
       "alternate_titles": [],
       "auditorium": null,
@@ -565,6 +469,30 @@
       "subtitle_language": null,
       "technology": null,
       "time": "18:45:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": null,
+      "booking_url": null,
+      "cinema_id": "schauburg",
+      "cinema_name": "Schauburg Karlsruhe",
+      "date": "2026-12-12",
+      "dimension": null,
+      "director_names": [
+        "Jochen Isensee"
+      ],
+      "format_label": "OmU",
+      "movie_title": "A Doctor's Mind",
+      "movie_url": "https://www.schauburg.de/film/a-doctors-mind",
+      "original_language": null,
+      "original_title": null,
+      "production_countries": [],
+      "release_year": null,
+      "runtime_minutes": 99,
+      "screening_url": null,
+      "subtitle_language": null,
+      "technology": null,
+      "time": "16:45:00"
     }
   ],
   "success": true

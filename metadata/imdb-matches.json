@@ -5926,6 +5926,20 @@
     "status": "confident",
     "verified_at": "2026-08-06T08:51:49.658218+00:00"
   },
+  "przepis na swieta the perfect holiday recipe polnisch": {
+    "authoritative_titles": [],
+    "imdb_id": null,
+    "key": "przepis na swieta the perfect holiday recipe polnisch",
+    "matched_by": [],
+    "matched_title": null,
+    "matched_year": null,
+    "query_title": "Przepis na swieta - The Perfect Holiday Recipe (Polnisch",
+    "reason": "no_match",
+    "resolved_via": null,
+    "score": -100,
+    "status": "search_fallback",
+    "verified_at": "2026-12-04T14:42:43.371685+00:00"
+  },
   "przepis na swieta the perfect holiday recipe|2026": {
     "authoritative_titles": [],
     "imdb_id": null,
@@ -5939,6 +5953,20 @@
     "score": 75,
     "status": "search_fallback",
     "verified_at": "2026-11-29T15:28:07.180193+00:00"
+  },
+  "przepis na święta": {
+    "authoritative_titles": [],
+    "imdb_id": null,
+    "key": "przepis na święta",
+    "matched_by": [],
+    "matched_title": null,
+    "matched_year": null,
+    "query_title": "Przepis na Święta",
+    "reason": "no_imdb_id",
+    "resolved_via": null,
+    "score": 50,
+    "status": "search_fallback",
+    "verified_at": "2026-12-04T14:42:44.048047+00:00"
   },
   "puella magi madoka magica der film walpurgisnacht rising jap mit deutschen ut": {
     "authoritative_titles": [
