@@ -7,85 +7,12 @@
   "error": null,
   "fresh": true,
   "requested_date_range": {
-    "end": "2026-12-11",
-    "start": "2026-12-04"
+    "end": "2026-12-12",
+    "start": "2026-12-05"
   },
-  "retrieved_at": "2026-12-04T15:42:06.984161+01:00",
+  "retrieved_at": "2026-12-05T16:30:45.953095+01:00",
   "schema_version": 4,
   "screenings": [
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-04",
-      "dimension": null,
-      "director_names": [
-        "Nathan Fielder & Lance Oppenheim"
-      ],
-      "format_label": "OmU",
-      "movie_title": "You Can See Everything",
-      "movie_url": "https://www.schauburg.de/film/you-can-see-everything-ov",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 174,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "20:30:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-04",
-      "dimension": null,
-      "director_names": [
-        "Tony Gilroy"
-      ],
-      "format_label": "OmU",
-      "movie_title": "Behemoth!",
-      "movie_url": "https://www.schauburg.de/film/behemoth-stuecke-eines-lebens",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 124,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "20:45:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-04",
-      "dimension": null,
-      "director_names": [
-        "Javier Calvo",
-        "Javier Ambrossi"
-      ],
-      "format_label": "OmU",
-      "movie_title": "La Bola negra",
-      "movie_url": "https://www.schauburg.de/film/la-bola-negra",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 155,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "20:45:00"
-    },
     {
       "alternate_titles": [],
       "auditorium": null,
@@ -493,6 +420,54 @@
       "subtitle_language": null,
       "technology": null,
       "time": "16:45:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": null,
+      "booking_url": null,
+      "cinema_id": "schauburg",
+      "cinema_name": "Schauburg Karlsruhe",
+      "date": "2026-12-13",
+      "dimension": null,
+      "director_names": [
+        "Steven Lisberger"
+      ],
+      "format_label": "OmU",
+      "movie_title": "Tron (OmU)",
+      "movie_url": "https://www.schauburg.de/film/tron",
+      "original_language": null,
+      "original_title": null,
+      "production_countries": [],
+      "release_year": null,
+      "runtime_minutes": 96,
+      "screening_url": null,
+      "subtitle_language": null,
+      "technology": null,
+      "time": "15:00:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": null,
+      "booking_url": null,
+      "cinema_id": "schauburg",
+      "cinema_name": "Schauburg Karlsruhe",
+      "date": "2026-12-13",
+      "dimension": null,
+      "director_names": [
+        "Jochen Isensee"
+      ],
+      "format_label": "OmU",
+      "movie_title": "A Doctor's Mind",
+      "movie_url": "https://www.schauburg.de/film/a-doctors-mind",
+      "original_language": null,
+      "original_title": null,
+      "production_countries": [],
+      "release_year": null,
+      "runtime_minutes": 99,
+      "screening_url": null,
+      "subtitle_language": null,
+      "technology": null,
+      "time": "21:00:00"
     }
   ],
   "success": true

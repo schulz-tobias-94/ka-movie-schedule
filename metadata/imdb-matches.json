@@ -55,11 +55,11 @@
     "matched_title": null,
     "matched_year": null,
     "query_title": "A Doctor's Mind",
-    "reason": "no_match",
+    "reason": "no_imdb_id",
     "resolved_via": null,
-    "score": -100,
+    "score": 80,
     "status": "search_fallback",
-    "verified_at": "2026-09-27T11:58:03.395024+00:00"
+    "verified_at": "2026-12-05T15:31:22.351867+00:00"
   },
   "a i künstliche intelligenz": {
     "authoritative_titles": [
@@ -4483,6 +4483,56 @@
     "status": "search_fallback",
     "verified_at": "2026-09-22T11:31:08.544270+00:00"
   },
+  "maatrubhumi may war rest in peace": {
+    "authoritative_titles": [
+      "Maatrubhumi: May War Rest in Peace",
+      "Maatrubhumi:  May War Rest in Peace",
+      "मातृभूमि",
+      "Battle of Galwan",
+      "मातृभूमि"
+    ],
+    "imdb_id": "tt27610832",
+    "key": "maatrubhumi may war rest in peace",
+    "matched_by": [
+      "German localized title",
+      "exact year",
+      "runtime within five",
+      "original language"
+    ],
+    "matched_title": "Maatrubhumi:  May War Rest in Peace",
+    "matched_year": 2026,
+    "query_title": "Maatrubhumi: May War Rest in Peace",
+    "reason": null,
+    "resolved_via": "maatrubhumi may war rest in peace|2026",
+    "score": 94,
+    "status": "confident",
+    "verified_at": "2026-12-05T15:31:21.891181+00:00"
+  },
+  "maatrubhumi may war rest in peace|2026": {
+    "authoritative_titles": [
+      "Maatrubhumi: May War Rest in Peace",
+      "Maatrubhumi:  May War Rest in Peace",
+      "मातृभूमि",
+      "Battle of Galwan",
+      "मातृभूमि"
+    ],
+    "imdb_id": "tt27610832",
+    "key": "maatrubhumi may war rest in peace|2026",
+    "matched_by": [
+      "German localized title",
+      "exact year",
+      "runtime within five",
+      "original language"
+    ],
+    "matched_title": "Maatrubhumi:  May War Rest in Peace",
+    "matched_year": 2026,
+    "query_title": "Maatrubhumi: May War Rest in Peace",
+    "reason": null,
+    "resolved_via": null,
+    "score": 94,
+    "status": "confident",
+    "verified_at": "2026-12-05T15:31:21.891181+00:00"
+  },
   "macbeth": {
     "authoritative_titles": [
       "Macbeth",
@@ -5939,6 +5989,20 @@
     "score": -100,
     "status": "search_fallback",
     "verified_at": "2026-12-04T14:42:43.371685+00:00"
+  },
+  "przepis na swieta the perfect holiday recipe polnisch|2026": {
+    "authoritative_titles": [],
+    "imdb_id": null,
+    "key": "przepis na swieta the perfect holiday recipe polnisch|2026",
+    "matched_by": [],
+    "matched_title": null,
+    "matched_year": null,
+    "query_title": "Przepis na swieta - The Perfect Holiday Recipe (Polnisch",
+    "reason": "no_match",
+    "resolved_via": null,
+    "score": -100,
+    "status": "search_fallback",
+    "verified_at": "2026-12-05T15:31:21.785800+00:00"
   },
   "przepis na swieta the perfect holiday recipe|2026": {
     "authoritative_titles": [],
@@ -8659,6 +8723,105 @@
     "score": 50,
     "status": "search_fallback",
     "verified_at": "2026-08-06T08:51:48.944363+00:00"
+  },
+  "umamusume pretty derby beginning of a new era": {
+    "authoritative_titles": [
+      "Umamusume: Pretty Derby - Beginning of a New Era",
+      "Umamusume: Pretty Derby - Beginning of a New Era",
+      "ウマ娘 プリティーダービー 新時代の扉",
+      "Uma Musume: Pretty Derby – Beginning of a New Era",
+      "Uma Musume Pretty Derby: Shinjidai no Tobira",
+      "Umamusume Pretty Derby: Shinjidai no Tobira",
+      "赛马娘新剧场版：新时代之扉",
+      "Uma Musume Pretty Derby Beginning of a New Era",
+      "赛马娘 新时代之扉",
+      "赛马娘Pretty Derby：新时代之门",
+      "UMAMUSUME: PRETTY DERBY - El Inicio De Una Nueva Era",
+      "Umamusume: Pretty Derby",
+      "Umamusume: Pretty Derby - Egy új korszak kezdete",
+      "Uma Musume: Pretty Derby - Shin Jidai no Tobira"
+    ],
+    "imdb_id": "tt30648377",
+    "key": "umamusume pretty derby beginning of a new era",
+    "matched_by": [
+      "TMDb authoritative title alias"
+    ],
+    "matched_title": "Umamusume: Pretty Derby - Beginning of a New Era",
+    "matched_year": 2024,
+    "query_title": "Umamusume: Pretty Derby - Beginning of a New Era",
+    "reason": null,
+    "resolved_via": "umamusume pretty derby beginning of a new era jap mit dt ut|2024",
+    "score": 94,
+    "status": "confident",
+    "verified_at": "2026-12-05T15:31:23.517445+00:00"
+  },
+  "umamusume pretty derby beginning of a new era jap mit dt ut": {
+    "authoritative_titles": [
+      "Umamusume: Pretty Derby - Beginning of a New Era",
+      "Umamusume: Pretty Derby - Beginning of a New Era",
+      "ウマ娘 プリティーダービー 新時代の扉",
+      "Uma Musume: Pretty Derby – Beginning of a New Era",
+      "Uma Musume Pretty Derby: Shinjidai no Tobira",
+      "Umamusume Pretty Derby: Shinjidai no Tobira",
+      "赛马娘新剧场版：新时代之扉",
+      "Uma Musume Pretty Derby Beginning of a New Era",
+      "赛马娘 新时代之扉",
+      "赛马娘Pretty Derby：新时代之门",
+      "UMAMUSUME: PRETTY DERBY - El Inicio De Una Nueva Era",
+      "Umamusume: Pretty Derby",
+      "Umamusume: Pretty Derby - Egy új korszak kezdete",
+      "Uma Musume: Pretty Derby - Shin Jidai no Tobira"
+    ],
+    "imdb_id": "tt30648377",
+    "key": "umamusume pretty derby beginning of a new era jap mit dt ut",
+    "matched_by": [
+      "alternate title",
+      "exact year",
+      "runtime within five",
+      "original language"
+    ],
+    "matched_title": "Umamusume: Pretty Derby - Beginning of a New Era",
+    "matched_year": 2024,
+    "query_title": "Umamusume: Pretty Derby - Beginning of a New Era (jap.mit dt.Ut)",
+    "reason": null,
+    "resolved_via": "umamusume pretty derby beginning of a new era jap mit dt ut|2024",
+    "score": 94,
+    "status": "confident",
+    "verified_at": "2026-12-05T15:31:23.517445+00:00"
+  },
+  "umamusume pretty derby beginning of a new era jap mit dt ut|2024": {
+    "authoritative_titles": [
+      "Umamusume: Pretty Derby - Beginning of a New Era",
+      "Umamusume: Pretty Derby - Beginning of a New Era",
+      "ウマ娘 プリティーダービー 新時代の扉",
+      "Uma Musume: Pretty Derby – Beginning of a New Era",
+      "Uma Musume Pretty Derby: Shinjidai no Tobira",
+      "Umamusume Pretty Derby: Shinjidai no Tobira",
+      "赛马娘新剧场版：新时代之扉",
+      "Uma Musume Pretty Derby Beginning of a New Era",
+      "赛马娘 新时代之扉",
+      "赛马娘Pretty Derby：新时代之门",
+      "UMAMUSUME: PRETTY DERBY - El Inicio De Una Nueva Era",
+      "Umamusume: Pretty Derby",
+      "Umamusume: Pretty Derby - Egy új korszak kezdete",
+      "Uma Musume: Pretty Derby - Shin Jidai no Tobira"
+    ],
+    "imdb_id": "tt30648377",
+    "key": "umamusume pretty derby beginning of a new era jap mit dt ut|2024",
+    "matched_by": [
+      "alternate title",
+      "exact year",
+      "runtime within five",
+      "original language"
+    ],
+    "matched_title": "Umamusume: Pretty Derby - Beginning of a New Era",
+    "matched_year": 2024,
+    "query_title": "Umamusume: Pretty Derby - Beginning of a New Era (jap.mit dt.Ut)",
+    "reason": null,
+    "resolved_via": null,
+    "score": 94,
+    "status": "confident",
+    "verified_at": "2026-12-05T15:31:23.517445+00:00"
   },
   "verity": {
     "authoritative_titles": [],
