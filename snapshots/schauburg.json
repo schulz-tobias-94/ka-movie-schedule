@@ -7,60 +7,12 @@
   "error": null,
   "fresh": true,
   "requested_date_range": {
-    "end": "2026-12-12",
-    "start": "2026-12-05"
+    "end": "2026-12-13",
+    "start": "2026-12-06"
   },
-  "retrieved_at": "2026-12-05T16:30:45.953095+01:00",
+  "retrieved_at": "2026-12-06T16:33:47.071969+01:00",
   "schema_version": 4,
   "screenings": [
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-05",
-      "dimension": null,
-      "director_names": [
-        "Darko Tresnjak"
-      ],
-      "format_label": "OmU",
-      "movie_title": "Met Opera 2026/27: Camille Saint-Saëns SAMSON ET DALILA",
-      "movie_url": "https://www.schauburg.de/film/met-opera-2026/27-camille-saint-saens-samson-et-dalila",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 240,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "18:00:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-05",
-      "dimension": null,
-      "director_names": [
-        "Nathan Fielder & Lance Oppenheim"
-      ],
-      "format_label": "OV",
-      "movie_title": "You Can See Everything",
-      "movie_url": "https://www.schauburg.de/film/you-can-see-everything-ov",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 174,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "20:30:00"
-    },
     {
       "alternate_titles": [],
       "auditorium": null,
@@ -468,6 +420,30 @@
       "subtitle_language": null,
       "technology": null,
       "time": "21:00:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": null,
+      "booking_url": null,
+      "cinema_id": "schauburg",
+      "cinema_name": "Schauburg Karlsruhe",
+      "date": "2026-12-14",
+      "dimension": null,
+      "director_names": [
+        "Jochen Isensee"
+      ],
+      "format_label": "OmU",
+      "movie_title": "A Doctor's Mind",
+      "movie_url": "https://www.schauburg.de/film/a-doctors-mind",
+      "original_language": null,
+      "original_title": null,
+      "production_countries": [],
+      "release_year": null,
+      "runtime_minutes": 99,
+      "screening_url": null,
+      "subtitle_language": null,
+      "technology": null,
+      "time": "16:30:00"
     }
   ],
   "success": true

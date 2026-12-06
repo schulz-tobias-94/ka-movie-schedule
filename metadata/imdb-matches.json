@@ -8552,6 +8552,35 @@
     "status": "confident",
     "verified_at": "2026-08-03T12:37:37.008061+00:00"
   },
+  "tron": {
+    "authoritative_titles": [
+      "Tron",
+      "Tron",
+      "Tron",
+      "",
+      "TRON: The Original Classic",
+      "컴퓨터 전사 트론",
+      "컴퓨터전사 트론",
+      "Tron: Uma Odisseia Eletrônica",
+      "创",
+      "Tron 1"
+    ],
+    "imdb_id": "tt0084827",
+    "key": "tron",
+    "matched_by": [
+      "German localized title",
+      "director match",
+      "runtime within five"
+    ],
+    "matched_title": "Tron",
+    "matched_year": 1982,
+    "query_title": "Tron",
+    "reason": null,
+    "resolved_via": null,
+    "score": 93,
+    "status": "confident",
+    "verified_at": "2026-12-06T15:34:23.809536+00:00"
+  },
   "tränen der erinnerung only yesterday": {
     "authoritative_titles": [
       "Tränen der Erinnerung - Only Yesterday",
