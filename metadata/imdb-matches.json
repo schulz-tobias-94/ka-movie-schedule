@@ -1758,6 +1758,28 @@
     "status": "confident",
     "verified_at": "2026-10-04T12:16:43.213710+00:00"
   },
+  "der festländer": {
+    "authoritative_titles": [
+      "Der Festländer",
+      "The Incomer",
+      "The Incomer"
+    ],
+    "imdb_id": "tt36980182",
+    "key": "der festländer",
+    "matched_by": [
+      "German localized title",
+      "director match",
+      "runtime within five"
+    ],
+    "matched_title": "The Incomer",
+    "matched_year": 2026,
+    "query_title": "Der Festländer",
+    "reason": null,
+    "resolved_via": null,
+    "score": 93,
+    "status": "confident",
+    "verified_at": "2026-12-07T19:05:54.939352+00:00"
+  },
   "der herr der ringe die gefährten extended version|2001": {
     "authoritative_titles": [],
     "imdb_id": null,
@@ -3122,6 +3144,20 @@
     "score": 0,
     "status": "search_fallback",
     "verified_at": "2026-11-08T13:16:34.310587+00:00"
+  },
+  "frühstück you can see everything": {
+    "authoritative_titles": [],
+    "imdb_id": null,
+    "key": "frühstück you can see everything",
+    "matched_by": [],
+    "matched_title": null,
+    "matched_year": null,
+    "query_title": "Frühstück - You Can See Everything",
+    "reason": "no_match",
+    "resolved_via": null,
+    "score": 0,
+    "status": "search_fallback",
+    "verified_at": "2026-12-07T19:05:56.031537+00:00"
   },
   "george michael the faith tour": {
     "authoritative_titles": [
