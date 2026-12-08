@@ -47,6 +47,29 @@
     "status": "confident",
     "verified_at": "2026-11-26T16:48:08.279114+00:00"
   },
+  "2 aile arasında": {
+    "authoritative_titles": [
+      "2 Aile Arasında",
+      "2 Aile Arasında",
+      "2 Aile Arasında",
+      "",
+      "İki Ailə Arasında",
+      "2 Ailə Arasında"
+    ],
+    "imdb_id": "tt43350807",
+    "key": "2 aile arasında",
+    "matched_by": [
+      "TMDb authoritative title alias"
+    ],
+    "matched_title": "2 Aile Arasında",
+    "matched_year": 2026,
+    "query_title": "2 Aile Arasında",
+    "reason": null,
+    "resolved_via": "2 aile arasinda|2026",
+    "score": 75,
+    "status": "confident",
+    "verified_at": "2026-11-26T16:48:08.279114+00:00"
+  },
   "a doctor s mind": {
     "authoritative_titles": [],
     "imdb_id": null,
@@ -334,6 +357,108 @@
     "score": 50,
     "status": "confident",
     "verified_at": "2026-08-03T12:37:38.102537+00:00"
+  },
+  "avengers doomsday": {
+    "authoritative_titles": [
+      "Avengers: Doomsday",
+      "Avengers: Doomsday",
+      "Avengers: Doomsday",
+      "",
+      "Marvel Studios' Avengers: The Kang Dynasty",
+      "Avengers: The Kang Dynasty",
+      "어벤져스 5",
+      "Qasoskorlar: Kang sulolasi",
+      "הנוקמים: דומסדיי",
+      "Avengers 5",
+      "Marvel Studios' Avengers: Doomsday",
+      "הנוקמים: עלייתו של דוקטור דום",
+      "Мстители: Судный день",
+      "Мстители 5",
+      "Bosszúállók: Ítéletnap",
+      "復仇者聯盟：末日降臨",
+      "Marvel Studios Vingadores: Doutor Destino",
+      "復仇者聯盟：末日崛起",
+      "הנוקמים: יום הדין",
+      "הנוקמים 5",
+      "Keršytojai 5",
+      "انتقام‌ جویان: روز قیامت",
+      "एभेन्जर्स: डुम्सडे",
+      "Yenilmezler: Doomsday",
+      "Qisasçılar: Qiyamət Günü",
+      "Qisasçılar 5",
+      "Avengers: Kıyamet Günü",
+      "הנוקמים עלייתו של דוקטור דום",
+      "האוונג'רס דומסדיי",
+      "Кек алушылар: Қиямет күні",
+      "อเวนเจอร์ส ดูมส์เดย์"
+    ],
+    "imdb_id": "tt21357150",
+    "key": "avengers doomsday",
+    "matched_by": [
+      "German localized title",
+      "exact year",
+      "runtime within five",
+      "original language"
+    ],
+    "matched_title": "Avengers: Doomsday",
+    "matched_year": 2026,
+    "query_title": "Avengers: Doomsday",
+    "reason": null,
+    "resolved_via": "avengers doomsday|2026",
+    "score": 94,
+    "status": "confident",
+    "verified_at": "2026-12-08T18:10:02.606915+00:00"
+  },
+  "avengers doomsday|2026": {
+    "authoritative_titles": [
+      "Avengers: Doomsday",
+      "Avengers: Doomsday",
+      "Avengers: Doomsday",
+      "",
+      "Marvel Studios' Avengers: The Kang Dynasty",
+      "Avengers: The Kang Dynasty",
+      "어벤져스 5",
+      "Qasoskorlar: Kang sulolasi",
+      "הנוקמים: דומסדיי",
+      "Avengers 5",
+      "Marvel Studios' Avengers: Doomsday",
+      "הנוקמים: עלייתו של דוקטור דום",
+      "Мстители: Судный день",
+      "Мстители 5",
+      "Bosszúállók: Ítéletnap",
+      "復仇者聯盟：末日降臨",
+      "Marvel Studios Vingadores: Doutor Destino",
+      "復仇者聯盟：末日崛起",
+      "הנוקמים: יום הדין",
+      "הנוקמים 5",
+      "Keršytojai 5",
+      "انتقام‌ جویان: روز قیامت",
+      "एभेन्जर्स: डुम्सडे",
+      "Yenilmezler: Doomsday",
+      "Qisasçılar: Qiyamət Günü",
+      "Qisasçılar 5",
+      "Avengers: Kıyamet Günü",
+      "הנוקמים עלייתו של דוקטור דום",
+      "האוונג'רס דומסדיי",
+      "Кек алушылар: Қиямет күні",
+      "อเวนเจอร์ส ดูมส์เดย์"
+    ],
+    "imdb_id": "tt21357150",
+    "key": "avengers doomsday|2026",
+    "matched_by": [
+      "German localized title",
+      "exact year",
+      "runtime within five",
+      "original language"
+    ],
+    "matched_title": "Avengers: Doomsday",
+    "matched_year": 2026,
+    "query_title": "Avengers: Doomsday",
+    "reason": null,
+    "resolved_via": null,
+    "score": 94,
+    "status": "confident",
+    "verified_at": "2026-12-08T18:10:02.606915+00:00"
   },
   "avengers endgame": {
     "authoritative_titles": [
@@ -2604,6 +2729,59 @@
     "status": "search_fallback",
     "verified_at": "2026-09-27T11:58:01.355228+00:00"
   },
+  "dune part three": {
+    "authoritative_titles": [
+      "Dune: Part Three",
+      "Dune: Part Three",
+      "Dune: Part Three",
+      "",
+      "듄 3",
+      "Dune 3",
+      "Dune: Part 3",
+      "חולית 3",
+      "Duna 3",
+      "Duna: Parte 3",
+      "Dyun 3",
+      "Dyun: 3-cü Hissə",
+      "Dune : Partie 3",
+      "Duna: Parte Tres",
+      "Dyun: Üçüncü Hissə",
+      "Dune: 3-cü Hissə",
+      "Дюна 3",
+      "Dyuna 3",
+      "沙丘Ⅲ",
+      "ดูน ภาคสาม",
+      "Kopa: Trečia dalis"
+    ],
+    "imdb_id": "tt31378509",
+    "key": "dune part three",
+    "matched_by": [
+      "German localized title",
+      "original language"
+    ],
+    "matched_title": "Dune: Part Three",
+    "matched_year": 2026,
+    "query_title": "Dune: Part Three",
+    "reason": null,
+    "resolved_via": null,
+    "score": 56,
+    "status": "confident",
+    "verified_at": "2026-12-08T18:10:02.403259+00:00"
+  },
+  "dune part three 70 mm": {
+    "authoritative_titles": [],
+    "imdb_id": null,
+    "key": "dune part three 70 mm",
+    "matched_by": [],
+    "matched_title": null,
+    "matched_year": null,
+    "query_title": "Dune: Part Three 70 mm",
+    "reason": "no_match",
+    "resolved_via": null,
+    "score": null,
+    "status": "search_fallback",
+    "verified_at": "2026-12-08T18:10:02.444291+00:00"
+  },
   "ebenezer": {
     "authoritative_titles": [],
     "imdb_id": null,
@@ -4705,6 +4883,27 @@
     "score": 80,
     "status": "confident",
     "verified_at": "2026-12-03T07:01:45.221861+00:00"
+  },
+  "mayan chapter 1": {
+    "authoritative_titles": [
+      "Mayan: Chapter 1",
+      "Mayan - Chapter 1",
+      "മായൻ  - Chapter 1",
+      "Mayan"
+    ],
+    "imdb_id": "tt40919730",
+    "key": "mayan chapter 1",
+    "matched_by": [
+      "German localized title"
+    ],
+    "matched_title": "Mayan - Chapter 1",
+    "matched_year": 2026,
+    "query_title": "Mayan: Chapter 1",
+    "reason": null,
+    "resolved_via": null,
+    "score": 50,
+    "status": "confident",
+    "verified_at": "2026-12-08T18:10:02.327042+00:00"
   },
   "mayan|2026": {
     "authoritative_titles": [
@@ -9684,7 +9883,7 @@
     "resolved_via": null,
     "score": -100,
     "status": "search_fallback",
-    "verified_at": "2026-11-24T17:35:06.220865+00:00"
+    "verified_at": "2026-12-08T18:10:01.647178+00:00"
   },
   "مطلوب آيليان": {
     "authoritative_titles": [
