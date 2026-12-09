@@ -5293,6 +5293,29 @@
     "status": "confident",
     "verified_at": "2026-10-24T10:52:12.257303+00:00"
   },
+  "no good men": {
+    "authoritative_titles": [
+      "No Good Men",
+      "No Good Men",
+      "Kabul Jan",
+      "何觅良人"
+    ],
+    "imdb_id": "tt13868840",
+    "key": "no good men",
+    "matched_by": [
+      "German localized title",
+      "director match",
+      "runtime within five"
+    ],
+    "matched_title": "No Good Men",
+    "matched_year": 2026,
+    "query_title": "No Good Men",
+    "reason": null,
+    "resolved_via": null,
+    "score": 93,
+    "status": "confident",
+    "verified_at": "2026-12-09T20:44:29.334745+00:00"
+  },
   "oasis don t look back in anger": {
     "authoritative_titles": [
       "Oasis: Don't Look Back in Anger",
