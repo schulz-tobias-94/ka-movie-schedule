@@ -2342,7 +2342,11 @@
       "헝거게임: 선라이즈 온 더 리핑",
       "Los Juegos del Hambre: Amanecer en la Cosecha",
       "Igre gladi: Osvit dana žetve",
-      "เดอะ ฮังเกอร์เกมส์ รุ่งอรุณเกมล่าเกม"
+      "เดอะ ฮังเกอร์เกมส์ รุ่งอรุณเกมล่าเกม",
+      "بازی‌های گرسنگی: سپیده‌ دمِ مراسم انتخاب",
+      "Açlık Oyunları: Hasatta Gündoğumu",
+      "Bado Žaidynės: Aukų Dienai Auštant",
+      "Jogos Vorazes 6"
     ],
     "imdb_id": "tt32558705",
     "key": "die tribute von panem sunrise on the reaping",
@@ -2353,10 +2357,10 @@
     "matched_year": 2026,
     "query_title": "Die Tribute von Panem - Sunrise on the Reaping",
     "reason": null,
-    "resolved_via": "the hunger games sunrise on the reaping",
-    "score": 56,
+    "resolved_via": "die tribute von panem sunrise on the reaping engl|2026",
+    "score": 94,
     "status": "confident",
-    "verified_at": "2026-11-11T14:10:30.142347+00:00"
+    "verified_at": "2026-11-20T15:21:34.980409+00:00"
   },
   "die tribute von panem sunrise on the reaping engl": {
     "authoritative_titles": [
@@ -2443,7 +2447,11 @@
       "헝거게임: 선라이즈 온 더 리핑",
       "Los Juegos del Hambre: Amanecer en la Cosecha",
       "Igre gladi: Osvit dana žetve",
-      "เดอะ ฮังเกอร์เกมส์ รุ่งอรุณเกมล่าเกม"
+      "เดอะ ฮังเกอร์เกมส์ รุ่งอรุณเกมล่าเกม",
+      "بازی‌های گرسنگی: سپیده‌ دمِ مراسم انتخاب",
+      "Açlık Oyunları: Hasatta Gündoğumu",
+      "Bado Žaidynės: Aukų Dienai Auštant",
+      "Jogos Vorazes 6"
     ],
     "imdb_id": "tt32558705",
     "key": "die tribute von panem sunrise on the reaping|2026",
@@ -2454,10 +2462,10 @@
     "matched_year": 2026,
     "query_title": "Die Tribute von Panem - Sunrise on the Reaping",
     "reason": null,
-    "resolved_via": "the hunger games sunrise on the reaping",
-    "score": 56,
+    "resolved_via": "die tribute von panem sunrise on the reaping engl|2026",
+    "score": 94,
     "status": "confident",
-    "verified_at": "2026-11-11T14:10:30.142347+00:00"
+    "verified_at": "2026-11-20T15:21:34.980409+00:00"
   },
   "digger": {
     "authoritative_titles": [
@@ -2781,6 +2789,34 @@
     "score": null,
     "status": "search_fallback",
     "verified_at": "2026-12-08T18:10:02.444291+00:00"
+  },
+  "dune part three engl|2026": {
+    "authoritative_titles": [],
+    "imdb_id": null,
+    "key": "dune part three engl|2026",
+    "matched_by": [],
+    "matched_title": null,
+    "matched_year": null,
+    "query_title": "Dune: Part Three (engl",
+    "reason": "no_match",
+    "resolved_via": null,
+    "score": null,
+    "status": "search_fallback",
+    "verified_at": "2026-12-11T23:19:28.377030+00:00"
+  },
+  "dune part two 70 mm": {
+    "authoritative_titles": [],
+    "imdb_id": null,
+    "key": "dune part two 70 mm",
+    "matched_by": [],
+    "matched_title": null,
+    "matched_year": null,
+    "query_title": "Dune: Part Two 70 mm",
+    "reason": "no_match",
+    "resolved_via": null,
+    "score": null,
+    "status": "search_fallback",
+    "verified_at": "2026-12-11T23:19:28.432395+00:00"
   },
   "ebenezer": {
     "authoritative_titles": [],
@@ -8048,7 +8084,7 @@
     "matched_year": 2026,
     "query_title": "The Hunger Games: Sunrise on the Reaping",
     "reason": null,
-    "resolved_via": "die tribute von panem sunrise on the reaping engl|2026",
+    "resolved_via": "die tribute von panem sunrise on the reaping|2026",
     "score": 94,
     "status": "confident",
     "verified_at": "2026-11-20T15:21:34.980409+00:00"
