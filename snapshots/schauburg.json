@@ -10,7 +10,7 @@
     "end": "2026-12-19",
     "start": "2026-12-12"
   },
-  "retrieved_at": "2026-12-12T00:18:47.956917+01:00",
+  "retrieved_at": "2026-12-12T22:59:13.546865+01:00",
   "schema_version": 4,
   "screenings": [
     {
@@ -648,9 +648,11 @@
       "cinema_name": "Schauburg Karlsruhe",
       "date": "2026-12-19",
       "dimension": null,
-      "director_names": [],
+      "director_names": [
+        "Denis Villeneuve"
+      ],
       "format_label": "OV",
-      "movie_title": "Dune: Part Two 70 mm (OV)",
+      "movie_title": "Dune: Part Two - 70 mm Präsentation",
       "movie_url": "https://www.schauburg.de/film/dune-part-two-70-mm-ov",
       "original_language": null,
       "original_title": null,
