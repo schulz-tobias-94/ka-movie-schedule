@@ -2357,7 +2357,7 @@
     "matched_year": 2026,
     "query_title": "Die Tribute von Panem - Sunrise on the Reaping",
     "reason": null,
-    "resolved_via": "the hunger games sunrise on the reaping",
+    "resolved_via": "die tribute von panem sunrise on the reaping engl|2026",
     "score": 94,
     "status": "confident",
     "verified_at": "2026-11-20T15:21:34.980409+00:00"
@@ -2462,7 +2462,7 @@
     "matched_year": 2026,
     "query_title": "Die Tribute von Panem - Sunrise on the Reaping",
     "reason": null,
-    "resolved_via": "the hunger games sunrise on the reaping",
+    "resolved_via": "die tribute von panem sunrise on the reaping engl|2026",
     "score": 94,
     "status": "confident",
     "verified_at": "2026-11-20T15:21:34.980409+00:00"
@@ -4776,6 +4776,29 @@
     "score": 56,
     "status": "confident",
     "verified_at": "2026-09-23T11:29:01.209058+00:00"
+  },
+  "lo and behold wovon träumt das internet": {
+    "authoritative_titles": [
+      "Wovon träumt das Internet?",
+      "Lo and Behold: Reveries of the Connected World",
+      "Lo and Behold: Reveries of the Connected World",
+      "He aquí las ensoñaciones del mundo conectado",
+      "Lo and Behold: El inicio de Internet"
+    ],
+    "imdb_id": "tt5275828",
+    "key": "lo and behold wovon träumt das internet",
+    "matched_by": [
+      "German localized title",
+      "runtime within five"
+    ],
+    "matched_title": "Lo and Behold: Reveries of the Connected World",
+    "matched_year": 2016,
+    "query_title": "Lo and Behold - Wovon träumt das Internet?",
+    "reason": null,
+    "resolved_via": null,
+    "score": 63,
+    "status": "confident",
+    "verified_at": "2026-12-13T21:23:01.190789+00:00"
   },
   "lovebox": {
     "authoritative_titles": [],

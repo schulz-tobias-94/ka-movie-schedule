@@ -7,158 +7,12 @@
   "error": null,
   "fresh": true,
   "requested_date_range": {
-    "end": "2026-12-19",
-    "start": "2026-12-12"
+    "end": "2026-12-20",
+    "start": "2026-12-13"
   },
-  "retrieved_at": "2026-12-12T22:59:13.546865+01:00",
+  "retrieved_at": "2026-12-13T22:22:29.304398+01:00",
   "schema_version": 4,
   "screenings": [
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-12",
-      "dimension": null,
-      "director_names": [
-        "Tony Gilroy"
-      ],
-      "format_label": "OmU",
-      "movie_title": "Behemoth!",
-      "movie_url": "https://www.schauburg.de/film/behemoth-stuecke-eines-lebens",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 124,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "12:00:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-12",
-      "dimension": null,
-      "director_names": [
-        "Yuval Abraham",
-        "Rachel Szor"
-      ],
-      "format_label": "OmU",
-      "movie_title": "NAZA",
-      "movie_url": "https://www.schauburg.de/film/naza",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 80,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "14:30:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-12",
-      "dimension": null,
-      "director_names": [
-        "Jochen Isensee"
-      ],
-      "format_label": "OmU",
-      "movie_title": "A Doctor's Mind",
-      "movie_url": "https://www.schauburg.de/film/a-doctors-mind",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 99,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "16:45:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-12",
-      "dimension": null,
-      "director_names": [
-        "Martin McDonagh"
-      ],
-      "format_label": "OmU",
-      "movie_title": "Wild Horse Nine",
-      "movie_url": "https://www.schauburg.de/film/wild-horse-nine",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 118,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "18:30:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-12",
-      "dimension": null,
-      "director_names": [
-        "Nathan Fielder & Lance Oppenheim"
-      ],
-      "format_label": "OV",
-      "movie_title": "You Can See Everything",
-      "movie_url": "https://www.schauburg.de/film/you-can-see-everything-ov",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 174,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "20:00:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-12",
-      "dimension": null,
-      "director_names": [
-        "Javier Calvo",
-        "Javier Ambrossi"
-      ],
-      "format_label": "OmU",
-      "movie_title": "La Bola negra",
-      "movie_url": "https://www.schauburg.de/film/la-bola-negra",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 155,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "20:45:00"
-    },
     {
       "alternate_titles": [],
       "auditorium": null,
@@ -781,6 +635,30 @@
       "subtitle_language": null,
       "technology": null,
       "time": "20:30:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": null,
+      "booking_url": null,
+      "cinema_id": "schauburg",
+      "cinema_name": "Schauburg Karlsruhe",
+      "date": "2026-12-22",
+      "dimension": null,
+      "director_names": [
+        "Denis Villeneuve"
+      ],
+      "format_label": "OmU",
+      "movie_title": "Dune: Part Three 70 mm",
+      "movie_url": "https://www.schauburg.de/film/dune-part-three-70-mm",
+      "original_language": null,
+      "original_title": null,
+      "production_countries": [],
+      "release_year": null,
+      "runtime_minutes": 150,
+      "screening_url": null,
+      "subtitle_language": null,
+      "technology": null,
+      "time": "17:00:00"
     }
   ],
   "success": true
