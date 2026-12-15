@@ -2357,7 +2357,7 @@
     "matched_year": 2026,
     "query_title": "Die Tribute von Panem - Sunrise on the Reaping",
     "reason": null,
-    "resolved_via": "die tribute von panem sunrise on the reaping engl|2026",
+    "resolved_via": "the hunger games sunrise on the reaping",
     "score": 94,
     "status": "confident",
     "verified_at": "2026-11-20T15:21:34.980409+00:00"
@@ -2462,7 +2462,7 @@
     "matched_year": 2026,
     "query_title": "Die Tribute von Panem - Sunrise on the Reaping",
     "reason": null,
-    "resolved_via": "die tribute von panem sunrise on the reaping engl|2026",
+    "resolved_via": "the hunger games sunrise on the reaping",
     "score": 94,
     "status": "confident",
     "verified_at": "2026-11-20T15:21:34.980409+00:00"
@@ -5432,6 +5432,29 @@
     "score": 93,
     "status": "confident",
     "verified_at": "2026-12-09T20:44:29.334745+00:00"
+  },
+  "nur geträumt": {
+    "authoritative_titles": [
+      "Nur geträumt",
+      "Just an Illusion",
+      "Juste une illusion",
+      "错觉而已"
+    ],
+    "imdb_id": "tt36842933",
+    "key": "nur geträumt",
+    "matched_by": [
+      "German localized title",
+      "director match",
+      "runtime within five"
+    ],
+    "matched_title": "Just an Illusion",
+    "matched_year": 2026,
+    "query_title": "Nur geträumt",
+    "reason": null,
+    "resolved_via": null,
+    "score": 93,
+    "status": "confident",
+    "verified_at": "2026-12-15T01:25:24.010121+00:00"
   },
   "oasis don t look back in anger": {
     "authoritative_titles": [
@@ -9752,6 +9775,29 @@
     "status": "confident",
     "verified_at": "2026-10-30T12:46:31.386353+00:00"
   },
+  "wir das orchester": {
+    "authoritative_titles": [
+      "Wir, das Orchester",
+      "Nous l'orchestre de Paris",
+      "Nous, l'Orchestre",
+      "Me olemme Pariisin orkesteri"
+    ],
+    "imdb_id": "tt39183481",
+    "key": "wir das orchester",
+    "matched_by": [
+      "German localized title",
+      "director match",
+      "runtime within five"
+    ],
+    "matched_title": "Nous l'orchestre de Paris",
+    "matched_year": 2026,
+    "query_title": "Wir, das Orchester",
+    "reason": null,
+    "resolved_via": null,
+    "score": 93,
+    "status": "confident",
+    "verified_at": "2026-12-15T01:25:23.932121+00:00"
+  },
   "wtf did i see 2": {
     "authoritative_titles": [],
     "imdb_id": null,
@@ -9996,6 +10042,20 @@
     "score": 56,
     "status": "confident",
     "verified_at": "2026-10-18T10:58:15.772737+00:00"
+  },
+  "месники сходження доктора дума": {
+    "authoritative_titles": [],
+    "imdb_id": null,
+    "key": "месники сходження доктора дума",
+    "matched_by": [],
+    "matched_title": null,
+    "matched_year": null,
+    "query_title": "Месники: Сходження Доктора Дума",
+    "reason": "no_match",
+    "resolved_via": null,
+    "score": -100,
+    "status": "search_fallback",
+    "verified_at": "2026-12-15T01:25:23.841041+00:00"
   },
   "родичі": {
     "authoritative_titles": [],
