@@ -2759,22 +2759,22 @@
       "Dyuna 3",
       "沙丘Ⅲ",
       "ดูน ภาคสาม",
-      "Kopa: Trečia dalis"
+      "Kopa: Trečia dalis",
+      "Dune:Pjesa e Tretë"
     ],
     "imdb_id": "tt31378509",
     "key": "dune part three",
     "matched_by": [
-      "German localized title",
-      "original language"
+      "TMDb authoritative title alias"
     ],
     "matched_title": "Dune: Part Three",
     "matched_year": 2026,
     "query_title": "Dune: Part Three",
     "reason": null,
-    "resolved_via": null,
-    "score": 56,
+    "resolved_via": "dune part three in 70 mm präsentation",
+    "score": 93,
     "status": "confident",
-    "verified_at": "2026-12-08T18:10:02.403259+00:00"
+    "verified_at": "2026-12-16T02:14:20.380479+00:00"
   },
   "dune part three 70 mm": {
     "authoritative_titles": [],
@@ -2803,6 +2803,47 @@
     "score": null,
     "status": "search_fallback",
     "verified_at": "2026-12-11T23:19:28.377030+00:00"
+  },
+  "dune part three in 70 mm präsentation": {
+    "authoritative_titles": [
+      "Dune: Part Three",
+      "Dune: Part Three",
+      "Dune: Part Three",
+      "",
+      "듄 3",
+      "Dune 3",
+      "Dune: Part 3",
+      "חולית 3",
+      "Duna 3",
+      "Duna: Parte 3",
+      "Dyun 3",
+      "Dyun: 3-cü Hissə",
+      "Dune : Partie 3",
+      "Duna: Parte Tres",
+      "Dyun: Üçüncü Hissə",
+      "Dune: 3-cü Hissə",
+      "Дюна 3",
+      "Dyuna 3",
+      "沙丘Ⅲ",
+      "ดูน ภาคสาม",
+      "Kopa: Trečia dalis",
+      "Dune:Pjesa e Tretë"
+    ],
+    "imdb_id": "tt31378509",
+    "key": "dune part three in 70 mm präsentation",
+    "matched_by": [
+      "German localized title",
+      "director match",
+      "runtime within five"
+    ],
+    "matched_title": "Dune: Part Three",
+    "matched_year": 2026,
+    "query_title": "Dune: Part Three - in 70 mm Präsentation",
+    "reason": null,
+    "resolved_via": null,
+    "score": 93,
+    "status": "confident",
+    "verified_at": "2026-12-16T02:14:20.380479+00:00"
   },
   "dune part two 70 mm": {
     "authoritative_titles": [],
@@ -4550,6 +4591,70 @@
     "score": 33,
     "status": "search_fallback",
     "verified_at": "2026-10-13T14:05:56.961255+00:00"
+  },
+  "jumanji open world": {
+    "authoritative_titles": [
+      "Jumanji: Open World",
+      "Jumanji: Open World",
+      "Jumanji: Open World",
+      "",
+      "Jumanji 3",
+      "Jumanji 4",
+      "جومانجي 4",
+      "Jumanji: Velký útěk",
+      "Jumanji: Açıq Dünya",
+      "जुमान्जी: खुला संसार",
+      "เกมดูดโลก ผจญภัยหลุดโลก",
+      "Xhumanxhi:Botë e Hapur"
+    ],
+    "imdb_id": "tt26735127",
+    "key": "jumanji open world",
+    "matched_by": [
+      "German localized title",
+      "exact year",
+      "runtime within five",
+      "original language"
+    ],
+    "matched_title": "Jumanji: Open World",
+    "matched_year": 2026,
+    "query_title": "Jumanji: Open World",
+    "reason": null,
+    "resolved_via": "jumanji open world|2026",
+    "score": 94,
+    "status": "confident",
+    "verified_at": "2026-12-16T02:14:20.856285+00:00"
+  },
+  "jumanji open world|2026": {
+    "authoritative_titles": [
+      "Jumanji: Open World",
+      "Jumanji: Open World",
+      "Jumanji: Open World",
+      "",
+      "Jumanji 3",
+      "Jumanji 4",
+      "جومانجي 4",
+      "Jumanji: Velký útěk",
+      "Jumanji: Açıq Dünya",
+      "जुमान्जी: खुला संसार",
+      "เกมดูดโลก ผจญภัยหลุดโลก",
+      "Xhumanxhi:Botë e Hapur"
+    ],
+    "imdb_id": "tt26735127",
+    "key": "jumanji open world|2026",
+    "matched_by": [
+      "German localized title",
+      "exact year",
+      "runtime within five",
+      "original language"
+    ],
+    "matched_title": "Jumanji: Open World",
+    "matched_year": 2026,
+    "query_title": "Jumanji: Open World",
+    "reason": null,
+    "resolved_via": null,
+    "score": 94,
+    "status": "confident",
+    "verified_at": "2026-12-16T02:14:20.856285+00:00"
   },
   "katseye wild hearts": {
     "authoritative_titles": [
