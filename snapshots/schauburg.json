@@ -7,84 +7,12 @@
   "error": null,
   "fresh": true,
   "requested_date_range": {
-    "end": "2026-12-24",
-    "start": "2026-12-17"
+    "end": "2026-12-25",
+    "start": "2026-12-18"
   },
-  "retrieved_at": "2026-12-17T13:53:28.889082+01:00",
+  "retrieved_at": "2026-12-18T13:32:58.399289+01:00",
   "schema_version": 4,
   "screenings": [
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-17",
-      "dimension": null,
-      "director_names": [
-        "Robert Wise und Jerome Robbins"
-      ],
-      "format_label": "OmU",
-      "movie_title": "West Side Story",
-      "movie_url": "https://www.schauburg.de/film/west-side-story-omu",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 145,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "18:45:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-17",
-      "dimension": null,
-      "director_names": [
-        "Denis Villeneuve"
-      ],
-      "format_label": "OV",
-      "movie_title": "Dune: Part Three - in 70 mm Präsentation",
-      "movie_url": "https://www.schauburg.de/film/dune-part-three-70-mm",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 150,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "20:30:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-17",
-      "dimension": null,
-      "director_names": [
-        "Nathan Fielder & Lance Oppenheim"
-      ],
-      "format_label": "OmU",
-      "movie_title": "You Can See Everything",
-      "movie_url": "https://www.schauburg.de/film/you-can-see-everything-ov",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 174,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "20:30:00"
-    },
     {
       "alternate_titles": [],
       "auditorium": null,
@@ -669,54 +597,6 @@
       "cinema_id": "schauburg",
       "cinema_name": "Schauburg Karlsruhe",
       "date": "2026-12-26",
-      "dimension": null,
-      "director_names": [
-        "Denis Villeneuve"
-      ],
-      "format_label": "OV",
-      "movie_title": "Dune: Part Three - in 70 mm Präsentation",
-      "movie_url": "https://www.schauburg.de/film/dune-part-three-70-mm",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 150,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "20:30:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-27",
-      "dimension": null,
-      "director_names": [
-        "Denis Villeneuve"
-      ],
-      "format_label": "OV",
-      "movie_title": "Dune: Part Three - in 70 mm Präsentation",
-      "movie_url": "https://www.schauburg.de/film/dune-part-three-70-mm",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 150,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "17:00:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-28",
       "dimension": null,
       "director_names": [
         "Denis Villeneuve"
