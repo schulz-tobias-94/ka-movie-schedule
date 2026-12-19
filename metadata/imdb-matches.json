@@ -2859,6 +2859,45 @@
     "status": "confident",
     "verified_at": "2026-12-16T02:14:20.380479+00:00"
   },
+  "dune part three|2026": {
+    "authoritative_titles": [
+      "Dune: Part Three",
+      "Dune: Part Three",
+      "Dune: Part Three",
+      "",
+      "듄 3",
+      "Dune 3",
+      "Dune: Part 3",
+      "חולית 3",
+      "Duna 3",
+      "Duna: Parte 3",
+      "Dyun 3",
+      "Dyun: 3-cü Hissə",
+      "Dune : Partie 3",
+      "Duna: Parte Tres",
+      "Dyun: Üçüncü Hissə",
+      "Dune: 3-cü Hissə",
+      "Дюна 3",
+      "Dyuna 3",
+      "沙丘Ⅲ",
+      "ดูน ภาคสาม",
+      "Kopa: Trečia dalis",
+      "Dune:Pjesa e Tretë"
+    ],
+    "imdb_id": "tt31378509",
+    "key": "dune part three|2026",
+    "matched_by": [
+      "TMDb authoritative title alias"
+    ],
+    "matched_title": "Dune: Part Three",
+    "matched_year": 2026,
+    "query_title": "Dune: Part Three",
+    "reason": null,
+    "resolved_via": "dune part three in 70 mm präsentation",
+    "score": 93,
+    "status": "confident",
+    "verified_at": "2026-12-16T02:14:20.380479+00:00"
+  },
   "dune part two 70 mm": {
     "authoritative_titles": [],
     "imdb_id": null,
