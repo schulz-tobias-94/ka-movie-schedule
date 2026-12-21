@@ -4201,6 +4201,29 @@
     "status": "confident",
     "verified_at": "2026-11-05T14:32:47.416787+00:00"
   },
+  "i am martin parr": {
+    "authoritative_titles": [
+      "I Am Martin Parr",
+      "I Am Martin Parr",
+      "I Am Martin Parr",
+      ""
+    ],
+    "imdb_id": "tt33985496",
+    "key": "i am martin parr",
+    "matched_by": [
+      "German localized title",
+      "director match",
+      "runtime within five"
+    ],
+    "matched_title": "I Am Martin Parr",
+    "matched_year": 2024,
+    "query_title": "I Am Martin Parr",
+    "reason": null,
+    "resolved_via": null,
+    "score": 93,
+    "status": "confident",
+    "verified_at": "2026-12-21T14:59:19.585606+00:00"
+  },
   "i m game": {
     "authoritative_titles": [],
     "imdb_id": null,
