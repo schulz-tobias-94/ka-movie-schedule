@@ -7,60 +7,12 @@
   "error": null,
   "fresh": true,
   "requested_date_range": {
-    "end": "2026-12-28",
-    "start": "2026-12-21"
+    "end": "2026-12-29",
+    "start": "2026-12-22"
   },
-  "retrieved_at": "2026-12-21T15:58:46.168792+01:00",
+  "retrieved_at": "2026-12-22T14:52:40.921824+01:00",
   "schema_version": 4,
   "screenings": [
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-21",
-      "dimension": null,
-      "director_names": [
-        "Denis Villeneuve"
-      ],
-      "format_label": "OmU",
-      "movie_title": "Dune: Part Three - in 70 mm Präsentation",
-      "movie_url": "https://www.schauburg.de/film/dune-part-three-70-mm",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 150,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "20:30:00"
-    },
-    {
-      "alternate_titles": [],
-      "auditorium": null,
-      "booking_url": null,
-      "cinema_id": "schauburg",
-      "cinema_name": "Schauburg Karlsruhe",
-      "date": "2026-12-21",
-      "dimension": null,
-      "director_names": [
-        "Louis Paxton"
-      ],
-      "format_label": "OmU",
-      "movie_title": "Der Festländer",
-      "movie_url": "https://www.schauburg.de/film/der-festlaender",
-      "original_language": null,
-      "original_title": null,
-      "production_countries": [],
-      "release_year": null,
-      "runtime_minutes": 102,
-      "screening_url": null,
-      "subtitle_language": null,
-      "technology": null,
-      "time": "21:00:00"
-    },
     {
       "alternate_titles": [],
       "auditorium": null,
@@ -310,6 +262,30 @@
       "date": "2026-12-26",
       "dimension": null,
       "director_names": [
+        "Philippe Béziat"
+      ],
+      "format_label": "OmU",
+      "movie_title": "Wir, das Orchester",
+      "movie_url": "https://www.schauburg.de/film/wir-das-orchester",
+      "original_language": null,
+      "original_title": null,
+      "production_countries": [],
+      "release_year": null,
+      "runtime_minutes": 90,
+      "screening_url": null,
+      "subtitle_language": null,
+      "technology": null,
+      "time": "12:30:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": null,
+      "booking_url": null,
+      "cinema_id": "schauburg",
+      "cinema_name": "Schauburg Karlsruhe",
+      "date": "2026-12-26",
+      "dimension": null,
+      "director_names": [
         "Denis Villeneuve"
       ],
       "format_label": "OV",
@@ -324,6 +300,79 @@
       "subtitle_language": null,
       "technology": null,
       "time": "20:30:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": null,
+      "booking_url": null,
+      "cinema_id": "schauburg",
+      "cinema_name": "Schauburg Karlsruhe",
+      "date": "2026-12-26",
+      "dimension": null,
+      "director_names": [
+        "Javier Calvo",
+        "Javier Ambrossi"
+      ],
+      "format_label": "OmU",
+      "movie_title": "La Bola negra",
+      "movie_url": "https://www.schauburg.de/film/la-bola-negra",
+      "original_language": null,
+      "original_title": null,
+      "production_countries": [],
+      "release_year": null,
+      "runtime_minutes": 155,
+      "screening_url": null,
+      "subtitle_language": null,
+      "technology": null,
+      "time": "20:45:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": null,
+      "booking_url": null,
+      "cinema_id": "schauburg",
+      "cinema_name": "Schauburg Karlsruhe",
+      "date": "2026-12-26",
+      "dimension": null,
+      "director_names": [
+        "Nathan Fielder & Lance Oppenheim"
+      ],
+      "format_label": "OV",
+      "movie_title": "You Can See Everything",
+      "movie_url": "https://www.schauburg.de/film/you-can-see-everything-ov",
+      "original_language": null,
+      "original_title": null,
+      "production_countries": [],
+      "release_year": null,
+      "runtime_minutes": 174,
+      "screening_url": null,
+      "subtitle_language": null,
+      "technology": null,
+      "time": "20:45:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": null,
+      "booking_url": null,
+      "cinema_id": "schauburg",
+      "cinema_name": "Schauburg Karlsruhe",
+      "date": "2026-12-27",
+      "dimension": null,
+      "director_names": [
+        "Nathan Fielder & Lance Oppenheim"
+      ],
+      "format_label": "OmU",
+      "movie_title": "You Can See Everything",
+      "movie_url": "https://www.schauburg.de/film/you-can-see-everything-ov",
+      "original_language": null,
+      "original_title": null,
+      "production_countries": [],
+      "release_year": null,
+      "runtime_minutes": 174,
+      "screening_url": null,
+      "subtitle_language": null,
+      "technology": null,
+      "time": "13:00:00"
     },
     {
       "alternate_titles": [],
@@ -372,6 +421,54 @@
       "subtitle_language": null,
       "technology": null,
       "time": "20:30:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": null,
+      "booking_url": null,
+      "cinema_id": "schauburg",
+      "cinema_name": "Schauburg Karlsruhe",
+      "date": "2026-12-27",
+      "dimension": null,
+      "director_names": [
+        "Martin McDonagh"
+      ],
+      "format_label": "OmU",
+      "movie_title": "Wild Horse Nine",
+      "movie_url": "https://www.schauburg.de/film/wild-horse-nine",
+      "original_language": null,
+      "original_title": null,
+      "production_countries": [],
+      "release_year": null,
+      "runtime_minutes": 118,
+      "screening_url": null,
+      "subtitle_language": null,
+      "technology": null,
+      "time": "21:00:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": null,
+      "booking_url": null,
+      "cinema_id": "schauburg",
+      "cinema_name": "Schauburg Karlsruhe",
+      "date": "2026-12-28",
+      "dimension": null,
+      "director_names": [
+        "Philippe Béziat"
+      ],
+      "format_label": "OmU",
+      "movie_title": "Wir, das Orchester",
+      "movie_url": "https://www.schauburg.de/film/wir-das-orchester",
+      "original_language": null,
+      "original_title": null,
+      "production_countries": [],
+      "release_year": null,
+      "runtime_minutes": 90,
+      "screening_url": null,
+      "subtitle_language": null,
+      "technology": null,
+      "time": "15:00:00"
     },
     {
       "alternate_titles": [],
@@ -468,6 +565,55 @@
       "subtitle_language": null,
       "technology": null,
       "time": "19:00:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": null,
+      "booking_url": null,
+      "cinema_id": "schauburg",
+      "cinema_name": "Schauburg Karlsruhe",
+      "date": "2026-12-29",
+      "dimension": null,
+      "director_names": [
+        "Nathan Fielder & Lance Oppenheim"
+      ],
+      "format_label": "OmU",
+      "movie_title": "You Can See Everything",
+      "movie_url": "https://www.schauburg.de/film/you-can-see-everything-ov",
+      "original_language": null,
+      "original_title": null,
+      "production_countries": [],
+      "release_year": null,
+      "runtime_minutes": 174,
+      "screening_url": null,
+      "subtitle_language": null,
+      "technology": null,
+      "time": "20:30:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": null,
+      "booking_url": null,
+      "cinema_id": "schauburg",
+      "cinema_name": "Schauburg Karlsruhe",
+      "date": "2026-12-30",
+      "dimension": null,
+      "director_names": [
+        "Martin Darondeau",
+        "Bertrand Usclat"
+      ],
+      "format_label": "OmU",
+      "movie_title": "Comédie Française",
+      "movie_url": "https://www.schauburg.de/film/comedie-francaise",
+      "original_language": null,
+      "original_title": null,
+      "production_countries": [],
+      "release_year": null,
+      "runtime_minutes": 80,
+      "screening_url": null,
+      "subtitle_language": null,
+      "technology": null,
+      "time": "17:00:00"
     },
     {
       "alternate_titles": [],
@@ -634,6 +780,30 @@
       "subtitle_language": null,
       "technology": null,
       "time": "21:00:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": null,
+      "booking_url": null,
+      "cinema_id": "schauburg",
+      "cinema_name": "Schauburg Karlsruhe",
+      "date": "2027-01-02",
+      "dimension": null,
+      "director_names": [
+        "Denis Villeneuve"
+      ],
+      "format_label": "OmU",
+      "movie_title": "Dune: Part Three - in 70 mm Präsentation",
+      "movie_url": "https://www.schauburg.de/film/dune-part-three-70-mm",
+      "original_language": null,
+      "original_title": null,
+      "production_countries": [],
+      "release_year": null,
+      "runtime_minutes": 150,
+      "screening_url": null,
+      "subtitle_language": null,
+      "technology": null,
+      "time": "20:30:00"
     }
   ],
   "success": true

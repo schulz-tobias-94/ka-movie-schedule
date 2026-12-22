@@ -337,6 +337,20 @@
     "status": "confident",
     "verified_at": "2026-09-13T11:45:06.224556+00:00"
   },
+  "analog": {
+    "authoritative_titles": [],
+    "imdb_id": null,
+    "key": "analog",
+    "matched_by": [],
+    "matched_title": null,
+    "matched_year": null,
+    "query_title": "ANALOG",
+    "reason": "no_match",
+    "resolved_via": null,
+    "score": 20,
+    "status": "search_fallback",
+    "verified_at": "2026-12-22T13:53:11.290800+00:00"
+  },
   "ateez light the way in cinemas": {
     "authoritative_titles": [
       "ATEEZ: LIGHT THE WAY IN CINEMAS",
@@ -917,6 +931,26 @@
     "score": -100,
     "status": "search_fallback",
     "verified_at": "2026-10-18T10:58:16.178673+00:00"
+  },
+  "bts world tour arirang in jakarta": {
+    "authoritative_titles": [
+      "BTS WORLD TOUR [ARIRANG] in Jakarta",
+      "BTS WORLD TOUR [ARIRANG] in Jakarta",
+      "BTS WORLD TOUR [ARIRANG] in Jakarta"
+    ],
+    "imdb_id": "tt50488328",
+    "key": "bts world tour arirang in jakarta",
+    "matched_by": [
+      "German localized title"
+    ],
+    "matched_title": "BTS WORLD TOUR [ARIRANG] in Jakarta",
+    "matched_year": 2026,
+    "query_title": "BTS WORLD TOUR [ARIRANG] in Jakarta",
+    "reason": null,
+    "resolved_via": null,
+    "score": 50,
+    "status": "confident",
+    "verified_at": "2026-12-22T13:53:10.567086+00:00"
   },
   "bts world tour arirang in kaohsiung live viewing": {
     "authoritative_titles": [
@@ -6789,6 +6823,28 @@
     "status": "confident",
     "verified_at": "2026-09-30T12:28:56.745809+00:00"
   },
+  "rafadan tayfa gordion": {
+    "authoritative_titles": [
+      "Rafadan Tayfa: Gordion",
+      "Rafadan Tayfa: Gordion",
+      "Rafadan Tayfa: Gordion",
+      "",
+      "Rafadan Tayfa 6"
+    ],
+    "imdb_id": "tt39150157",
+    "key": "rafadan tayfa gordion",
+    "matched_by": [
+      "German localized title"
+    ],
+    "matched_title": "Rafadan Tayfa: Gordion",
+    "matched_year": 2026,
+    "query_title": "Rafadan Tayfa: Gordion",
+    "reason": null,
+    "resolved_via": null,
+    "score": 50,
+    "status": "confident",
+    "verified_at": "2026-12-22T13:53:10.033414+00:00"
+  },
   "ramayana rise of a legend": {
     "authoritative_titles": [
       "Ramayana: Rise of a Legend",
@@ -10261,6 +10317,20 @@
     "status": "search_fallback",
     "verified_at": "2026-10-27T12:03:49.890933+00:00"
   },
+  "джуманджі велика втеча": {
+    "authoritative_titles": [],
+    "imdb_id": null,
+    "key": "джуманджі велика втеча",
+    "matched_by": [],
+    "matched_title": null,
+    "matched_year": null,
+    "query_title": "Джуманджі: Велика втеча",
+    "reason": "no_match",
+    "resolved_via": null,
+    "score": -100,
+    "status": "search_fallback",
+    "verified_at": "2026-12-22T13:53:09.949183+00:00"
+  },
   "довженко перший погляд": {
     "authoritative_titles": [
       "Dovzhenko. Der erste Blick",
@@ -10300,6 +10370,20 @@
     "status": "search_fallback",
     "verified_at": "2026-12-15T01:25:23.841041+00:00"
   },
+  "родинне свято": {
+    "authoritative_titles": [],
+    "imdb_id": null,
+    "key": "родинне свято",
+    "matched_by": [],
+    "matched_title": null,
+    "matched_year": null,
+    "query_title": "Родинне свято",
+    "reason": "no_imdb_id",
+    "resolved_via": null,
+    "score": 56,
+    "status": "search_fallback",
+    "verified_at": "2026-12-22T13:53:10.207752+00:00"
+  },
   "родичі": {
     "authoritative_titles": [],
     "imdb_id": null,
@@ -10313,6 +10397,28 @@
     "score": 56,
     "status": "search_fallback",
     "verified_at": "2026-10-06T13:15:06.052973+00:00"
+  },
+  "скажене різдво": {
+    "authoritative_titles": [
+      "Скажене Різдво",
+      "Crazy Christmas",
+      "Скажене Різдво",
+      "Skazhene Rizdvo"
+    ],
+    "imdb_id": "tt38518157",
+    "key": "скажене різдво",
+    "matched_by": [
+      "German localized title",
+      "original language"
+    ],
+    "matched_title": "Crazy Christmas",
+    "matched_year": 2026,
+    "query_title": "Скажене Різдво",
+    "reason": null,
+    "resolved_via": null,
+    "score": 56,
+    "status": "confident",
+    "verified_at": "2026-12-22T13:53:10.108062+00:00"
   },
   "чарокрай королівство магії": {
     "authoritative_titles": [],
