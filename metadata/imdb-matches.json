@@ -1428,6 +1428,28 @@
     "status": "confident",
     "verified_at": "2026-09-18T11:08:38.605381+00:00"
   },
+  "comédie française": {
+    "authoritative_titles": [
+      "Comédie Française",
+      "Comédie-Française",
+      "De la Comédie-Française"
+    ],
+    "imdb_id": "tt37846373",
+    "key": "comédie française",
+    "matched_by": [
+      "German localized title",
+      "director match",
+      "runtime within five"
+    ],
+    "matched_title": "Comédie-Française",
+    "matched_year": 2026,
+    "query_title": "Comédie Française",
+    "reason": null,
+    "resolved_via": null,
+    "score": 93,
+    "status": "confident",
+    "verified_at": "2026-12-23T13:37:51.152807+00:00"
+  },
   "cosmic samson": {
     "authoritative_titles": [
       "Cosmic Samson",
@@ -7432,6 +7454,30 @@
     "score": 93,
     "status": "confident",
     "verified_at": "2026-10-13T14:05:53.225965+00:00"
+  },
+  "skiff": {
+    "authoritative_titles": [
+      "Skiff",
+      "Skiff",
+      "Skiff",
+      "",
+      "Üksik paat"
+    ],
+    "imdb_id": "tt28513051",
+    "key": "skiff",
+    "matched_by": [
+      "German localized title",
+      "director match",
+      "runtime within five"
+    ],
+    "matched_title": "Skiff",
+    "matched_year": 2026,
+    "query_title": "Skiff",
+    "reason": null,
+    "resolved_via": null,
+    "score": 93,
+    "status": "confident",
+    "verified_at": "2026-12-23T13:37:51.341750+00:00"
   },
   "sneak": {
     "authoritative_titles": [],
