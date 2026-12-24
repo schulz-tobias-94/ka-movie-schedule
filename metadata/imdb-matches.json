@@ -418,7 +418,7 @@
     "matched_year": 2026,
     "query_title": "Avengers: Doomsday",
     "reason": null,
-    "resolved_via": "avengers doomsday|2026",
+    "resolved_via": null,
     "score": 94,
     "status": "confident",
     "verified_at": "2026-12-08T18:10:02.606915+00:00"
