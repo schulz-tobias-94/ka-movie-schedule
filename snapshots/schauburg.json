@@ -7,10 +7,10 @@
   "error": null,
   "fresh": true,
   "requested_date_range": {
-    "end": "2026-12-31",
-    "start": "2026-12-24"
+    "end": "2027-01-01",
+    "start": "2026-12-25"
   },
-  "retrieved_at": "2026-12-24T14:42:35.508228+01:00",
+  "retrieved_at": "2026-12-25T14:35:58.498959+01:00",
   "schema_version": 4,
   "screenings": [
     {
@@ -540,6 +540,78 @@
       "subtitle_language": null,
       "technology": null,
       "time": "21:00:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": null,
+      "booking_url": null,
+      "cinema_id": "schauburg",
+      "cinema_name": "Schauburg Karlsruhe",
+      "date": "2027-01-02",
+      "dimension": null,
+      "director_names": [
+        "Denis Villeneuve"
+      ],
+      "format_label": "OmU",
+      "movie_title": "Dune: Part Three - in 70 mm Präsentation",
+      "movie_url": "https://www.schauburg.de/film/dune-part-three-70-mm",
+      "original_language": null,
+      "original_title": null,
+      "production_countries": [],
+      "release_year": null,
+      "runtime_minutes": 150,
+      "screening_url": null,
+      "subtitle_language": null,
+      "technology": null,
+      "time": "20:30:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": null,
+      "booking_url": null,
+      "cinema_id": "schauburg",
+      "cinema_name": "Schauburg Karlsruhe",
+      "date": "2027-01-03",
+      "dimension": null,
+      "director_names": [
+        "Denis Villeneuve"
+      ],
+      "format_label": "OV",
+      "movie_title": "Dune: Part Three - in 70 mm Präsentation",
+      "movie_url": "https://www.schauburg.de/film/dune-part-three-70-mm",
+      "original_language": null,
+      "original_title": null,
+      "production_countries": [],
+      "release_year": null,
+      "runtime_minutes": 150,
+      "screening_url": null,
+      "subtitle_language": null,
+      "technology": null,
+      "time": "17:00:00"
+    },
+    {
+      "alternate_titles": [],
+      "auditorium": null,
+      "booking_url": null,
+      "cinema_id": "schauburg",
+      "cinema_name": "Schauburg Karlsruhe",
+      "date": "2027-01-03",
+      "dimension": null,
+      "director_names": [
+        "Denis Villeneuve"
+      ],
+      "format_label": "OmU",
+      "movie_title": "Dune: Part Three - in 70 mm Präsentation",
+      "movie_url": "https://www.schauburg.de/film/dune-part-three-70-mm",
+      "original_language": null,
+      "original_title": null,
+      "production_countries": [],
+      "release_year": null,
+      "runtime_minutes": 150,
+      "screening_url": null,
+      "subtitle_language": null,
+      "technology": null,
+      "time": "20:30:00"
     }
   ],
   "success": true

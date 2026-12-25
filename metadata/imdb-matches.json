@@ -9767,6 +9767,31 @@
     "status": "search_fallback",
     "verified_at": "2026-12-18T12:33:23.012555+00:00"
   },
+  "werwulf": {
+    "authoritative_titles": [
+      "Werwulf",
+      "Werwulf",
+      "Werwulf",
+      "Werwulf : la bête maudite",
+      "L'homme loup",
+      "狼人"
+    ],
+    "imdb_id": "tt35514120",
+    "key": "werwulf",
+    "matched_by": [
+      "German localized title",
+      "director match",
+      "runtime within five"
+    ],
+    "matched_title": "Werwulf",
+    "matched_year": 2026,
+    "query_title": "Werwulf",
+    "reason": null,
+    "resolved_via": null,
+    "score": 93,
+    "status": "confident",
+    "verified_at": "2026-12-25T13:36:31.117074+00:00"
+  },
   "west side story": {
     "authoritative_titles": [],
     "imdb_id": null,
@@ -10257,7 +10282,7 @@
     "resolved_via": null,
     "score": 33,
     "status": "search_fallback",
-    "verified_at": "2026-12-10T22:29:30.777448+00:00"
+    "verified_at": "2026-12-25T13:36:30.803245+00:00"
   },
   "çakallarla dans 8 sututgart çikarmasi": {
     "authoritative_titles": [
