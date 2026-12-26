@@ -7,10 +7,10 @@
   "error": null,
   "fresh": true,
   "requested_date_range": {
-    "end": "2027-01-01",
-    "start": "2026-12-25"
+    "end": "2027-01-02",
+    "start": "2026-12-26"
   },
-  "retrieved_at": "2026-12-25T14:35:58.498959+01:00",
+  "retrieved_at": "2026-12-26T13:52:44.478838+01:00",
   "schema_version": 4,
   "screenings": [
     {
